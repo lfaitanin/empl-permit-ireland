@@ -89,7 +89,7 @@ export default function Dashboard() {
       </div>
       <p className="text-xs text-gray-400 text-right mb-5">{t.dashboard.dataThrough} {MONTHS_FULL[n2026 - 1]} 2026</p>
 
-      <AffiliateResources compact source="dashboard" className="mb-6" />
+      <AffiliateResources compact source="dashboard" categories={['banking', 'housing']} className="mb-6" />
 
       {/* Yearly Growth Chart */}
       <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4 sm:p-5 mb-6">

@@ -950,7 +950,7 @@ export default function HowToApply() {
         </p>
       </div>
 
-      <AffiliateResources source="apply" categories={['banking', 'esim', 'housing', 'courses']} className="mb-6" />
+      <AffiliateResources source="apply" categories={['banking', 'esim', 'housing']} className="mb-6" />
       <ConsultantLead source="apply" className="mb-8" />
 
       {/* Official links */}

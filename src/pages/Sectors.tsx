@@ -6,6 +6,7 @@ import { getCoursesForSector } from '../constants/sector-courses';
 import { formatNumber, MONTHS, monthRangeLabel } from '../lib/utils';
 import { useLang } from '../i18n/LangContext';
 import { useSEO } from '../hooks/useSEO';
+import AffiliateResources from '../components/AffiliateResources';
 
 const months2026 = summary.monthlyTrend2026.length;
 const YEAR_MONTH_COUNT: Record<number, number> = { 2022: 12, 2023: 12, 2024: 12, 2025: 12, 2026: months2026 };
@@ -149,6 +150,8 @@ export default function Sectors() {
           );
         })}
       </div>
+
+      <AffiliateResources source="sectors" categories={['courses']} className="mt-6" />
     </div>
   );
 }

@@ -317,7 +317,7 @@ export default function VisaGuide() {
         })}
       </div>
 
-      <AffiliateResources source="visa-guide" categories={['banking', 'esim', 'housing', 'courses']} className="mb-6" />
+      <AffiliateResources source="visa-guide" categories={['banking', 'esim', 'housing']} className="mb-6" />
       <ConsultantLead source="visa-guide" className="mb-8" />
 
       {/* External links */}

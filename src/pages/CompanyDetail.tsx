@@ -173,7 +173,7 @@ export default function CompanyDetail() {
         </div>
       </div>
 
-      <AffiliateResources source="company" categories={['banking', 'esim', 'housing', 'courses']} className="mt-6" />
+      <AffiliateResources source="company" categories={['banking', 'esim', 'housing']} className="mt-6" />
       <ConsultantLead source="company" context={name} className="mt-6" />
     </div>
   );

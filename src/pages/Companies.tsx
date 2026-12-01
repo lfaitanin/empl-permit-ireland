@@ -8,6 +8,7 @@ import { googleJobsUrl, linkedInUrl } from '../lib/url-builders';
 import { useLang } from '../i18n/LangContext';
 import { useSEO } from '../hooks/useSEO';
 import RadarWaitlist from '../components/RadarWaitlist';
+import AffiliateResources from '../components/AffiliateResources';
 
 const allCompanies = getAllCompanies();
 const fuse = new Fuse(allCompanies, { keys: ['name'], threshold: 0.3 });
@@ -279,6 +280,7 @@ export default function Companies() {
         </div>
       )}
 
+      <AffiliateResources source="companies" categories={['courses']} className="mt-6" />
       <RadarWaitlist source="companies" className="mt-6" />
     </div>
   );
