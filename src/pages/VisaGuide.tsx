@@ -3,6 +3,7 @@ import { ExternalLink, ChevronDown, ChevronUp, Briefcase, GraduationCap, Users, 
 import { useLang } from '../i18n/LangContext';
 import { useSEO } from '../hooks/useSEO';
 import AffiliateResources from '../components/AffiliateResources';
+import ConsultantLead from '../components/ConsultantLead';
 
 interface StampInfo {
   stamp: string;
@@ -316,7 +317,8 @@ export default function VisaGuide() {
         })}
       </div>
 
-      <AffiliateResources className="mb-8" />
+      <AffiliateResources source="visa-guide" categories={['banking', 'esim', 'housing', 'courses']} className="mb-6" />
+      <ConsultantLead source="visa-guide" className="mb-8" />
 
       {/* External links */}
       <div className="bg-gray-50 rounded-xl border border-gray-200 p-5">

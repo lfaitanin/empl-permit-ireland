@@ -91,6 +91,18 @@ export default function Privacy() {
         </section>
 
         <section>
+          <h2 className="text-lg font-semibold text-gray-900 mb-2">Adviser contact request</h2>
+          <p>
+            If you ask to be contacted, we store the name, email, occupation and note you submit,
+            together with the page you sent it from and your selected language. We use this only to
+            pass the enquiry to an immigration adviser so they can reply. That means these details
+            are shared with that adviser. We do not give immigration advice ourselves, and we do not
+            sell the list. The form is processed by a third-party form provider. To have an enquiry
+            deleted, contact us via the About page.
+          </p>
+        </section>
+
+        <section>
           <h2 className="text-lg font-semibold text-gray-900 mb-2">Sponsorship Job Radar waitlist</h2>
           <p>
             If you join the waitlist, we store the email address, occupation and answers you submit,
@@ -103,10 +115,12 @@ export default function Privacy() {
         <section>
           <h2 className="text-lg font-semibold text-gray-900 mb-2">Affiliate links</h2>
           <p>
-            Some links to third-party services (for example banking or online courses) are affiliate
-            or referral links. If you sign up through them, we may earn a small commission at no extra
-            cost to you. These links are marked as sponsored, and we do not share any of your data
-            with those providers — they only see that you arrived from this site.
+            Some links to third-party services (for example banking, eSIM, temporary housing or
+            online courses) are affiliate or referral links. If you sign up through them, we may earn
+            a small commission at no extra cost to you. These links are marked as sponsored, and we
+            do not share any of your data with those providers — they only see that you arrived from
+            this site. Clicks on these links are counted in aggregate in Vercel Analytics (partner
+            name and page only, not who clicked).
           </p>
         </section>
 

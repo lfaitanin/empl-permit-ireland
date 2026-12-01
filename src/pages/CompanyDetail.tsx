@@ -35,6 +35,8 @@ function summarySentences(t: Record<string, string>, lang: string, name: string,
 }
 import { useLang } from '../i18n/LangContext';
 import { useSEO } from '../hooks/useSEO';
+import AffiliateResources from '../components/AffiliateResources';
+import ConsultantLead from '../components/ConsultantLead';
 
 const YEAR_COLORS: Record<number, string> = { 2022: '#94a3b8', 2023: '#f59e0b', 2024: '#8b5cf6', 2025: '#2563eb', 2026: '#10b981' };
 
@@ -170,6 +172,9 @@ export default function CompanyDetail() {
           ))}
         </div>
       </div>
+
+      <AffiliateResources source="company" categories={['banking', 'esim', 'housing', 'courses']} className="mt-6" />
+      <ConsultantLead source="company" context={name} className="mt-6" />
     </div>
   );
 }

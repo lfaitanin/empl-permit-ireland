@@ -2,6 +2,7 @@ import { ExternalLink, UserPlus, Users, PenLine, CreditCard, Eye, AlertTriangle,
 import { useLang } from '../i18n/LangContext';
 import { useSEO } from '../hooks/useSEO';
 import AffiliateResources from '../components/AffiliateResources';
+import ConsultantLead from '../components/ConsultantLead';
 
 const EPOS_URL = 'https://epos.enterprise.gov.ie';
 const EPOS_INFO_URL = 'https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/latest-updates/new-eps/new-employment-permits-system.html';
@@ -949,7 +950,8 @@ export default function HowToApply() {
         </p>
       </div>
 
-      <AffiliateResources className="mb-8" />
+      <AffiliateResources source="apply" categories={['banking', 'esim', 'housing', 'courses']} className="mb-6" />
+      <ConsultantLead source="apply" className="mb-8" />
 
       {/* Official links */}
       <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4 sm:p-5">
