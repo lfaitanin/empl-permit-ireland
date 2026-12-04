@@ -49,6 +49,10 @@ export default function Footer() {
           This is an independent project. Not affiliated with the Irish Government.
         </p>
         <p>
+          <a href="/occupations" className="text-gray-400 hover:text-gray-300 underline text-xs">
+            Work permits by occupation
+          </a>
+          {' · '}
           <a href="/privacy" className="text-gray-400 hover:text-gray-300 underline text-xs">
             Privacy Policy
           </a>

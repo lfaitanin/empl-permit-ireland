@@ -7,12 +7,12 @@ const CLIENT_ID = import.meta.env.VITE_ADSENSE_CLIENT_ID as string | undefined;
 // no ads on the privacy policy, 404s or other unknown routes.
 const CONTENT_PATHS = new Set([
   '/', '/companies', '/sectors', '/counties', '/nationalities',
-  '/eligibility', '/visa-guide', '/apply', '/about',
+  '/eligibility', '/visa-guide', '/apply', '/about', '/occupations',
 ]);
 
 function isContentPage(pathname: string) {
   const path = pathname.replace(/\/+$/, '') || '/';
-  return CONTENT_PATHS.has(path) || /^\/companies\/[^/]+$/.test(path);
+  return CONTENT_PATHS.has(path) || /^\/companies\/[^/]+$/.test(path) || /^\/occupations\/[^/]+$/.test(path);
 }
 
 export default function AdSenseScript() {

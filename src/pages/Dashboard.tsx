@@ -7,6 +7,7 @@ import { useLang } from '../i18n/LangContext';
 import { useSEO } from '../hooks/useSEO';
 import AffiliateResources from '../components/AffiliateResources';
 import RadarWaitlist from '../components/RadarWaitlist';
+import { OCCUPATIONS } from '../data/occupations';
 
 const YEAR_COLORS: Record<number, string> = { 2022: '#94a3b8', 2023: '#f59e0b', 2024: '#8b5cf6', 2025: '#2563eb', 2026: '#10b981' };
 
@@ -90,6 +91,21 @@ export default function Dashboard() {
       <p className="text-xs text-gray-400 text-right mb-5">{t.dashboard.dataThrough} {MONTHS_FULL[n2026 - 1]} 2026</p>
 
       <AffiliateResources compact source="dashboard" categories={['banking', 'housing']} className="mb-6" />
+
+      <div className="mb-6">
+        <div className="flex items-center justify-between mb-2">
+          <h2 className="text-base font-semibold text-gray-900">Work permits by occupation</h2>
+          <Link to="/occupations" className="text-xs text-blue-600 hover:text-blue-800">All guides</Link>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          {OCCUPATIONS.map(o => (
+            <Link key={o.slug} to={`/occupations/${o.slug}`}
+              className="text-sm px-3 py-1.5 rounded-full border border-gray-200 bg-white text-gray-800 hover:border-blue-300 no-underline">
+              {o.title}
+            </Link>
+          ))}
+        </div>
+      </div>
 
       {/* Yearly Growth Chart */}
       <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4 sm:p-5 mb-6">

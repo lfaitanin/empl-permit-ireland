@@ -1,4 +1,5 @@
 import { useState, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import { Search, CheckCircle, XCircle, AlertTriangle, ExternalLink, ChevronDown, ChevronUp, Ban, Briefcase, Calculator } from 'lucide-react';
 
 const OTHER_PERMITS = [
@@ -194,7 +195,18 @@ export default function Eligibility() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-4 sm:py-8">
       <h1 className="text-3xl font-bold text-gray-900 mb-2">{t.eligibility.title}</h1>
-      <p className="text-gray-500 mb-8">{t.eligibility.subtitle}</p>
+      <p className="text-gray-500 mb-4">{t.eligibility.subtitle}</p>
+      <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-4 mb-8">
+        <h2 className="text-sm font-semibold text-gray-900 mb-2">Guides for common jobs</h2>
+        <div className="flex flex-wrap gap-2">
+          {['registered-nurse', 'software-developer', 'chef', 'housekeeper', 'meat-processing-operative', 'electrician'].map(slug => (
+            <Link key={slug} to={`/occupations/${slug}`} className="text-sm text-blue-600 hover:text-blue-800">
+              {slug.replace(/-/g, ' ')}
+            </Link>
+          ))}
+          <Link to="/occupations" className="text-sm text-gray-500 hover:text-gray-800">All ten</Link>
+        </div>
+      </div>
 
       {/* Search */}
       <div className="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-8">

@@ -13,6 +13,7 @@ export const STATIC_ROUTES = [
   { path: '/eligibility', priority: '0.9', changefreq: 'monthly' },
   { path: '/visa-guide', priority: '0.9', changefreq: 'monthly' },
   { path: '/apply', priority: '0.9', changefreq: 'monthly' },
+  { path: '/occupations', priority: '0.9', changefreq: 'monthly' },
   { path: '/about', priority: '0.5', changefreq: 'yearly' },
   { path: '/privacy', priority: '0.3', changefreq: 'yearly' },
 ];

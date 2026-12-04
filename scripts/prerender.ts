@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { STATIC_ROUTES, topCompanySlugs } from './routes';
+import { OCCUPATIONS } from '../src/data/occupations';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -34,7 +35,11 @@ function withHead(html: string, seo: SeoTags): string {
     .replace(/(<link rel="canonical" href=")[^"]*"/, `$1${attr(seo.url)}"`);
 }
 
-const routes = [...STATIC_ROUTES.map(r => r.path), ...topCompanySlugs().map(s => `/companies/${s}`)];
+const routes = [
+  ...STATIC_ROUTES.map(r => r.path),
+  ...OCCUPATIONS.map(o => `/occupations/${o.slug}`),
+  ...topCompanySlugs().map(s => `/companies/${s}`),
+];
 
 for (const route of routes) {
   const { html, seo } = await render(route);

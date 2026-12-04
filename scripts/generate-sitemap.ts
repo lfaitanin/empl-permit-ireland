@@ -2,6 +2,7 @@ import { writeFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { STATIC_ROUTES, topCompanySlugs } from './routes';
+import { OCCUPATIONS } from '../src/data/occupations';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
@@ -24,6 +25,13 @@ const urls = [
     <lastmod>${TODAY}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>`),
+  ...OCCUPATIONS.map(o => `
+  <url>
+    <loc>${BASE_URL}/occupations/${o.slug}</loc>
+    <lastmod>${TODAY}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>`),
 ].join('');
 
