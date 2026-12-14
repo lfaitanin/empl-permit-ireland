@@ -53,6 +53,10 @@ export default function Footer() {
             Work permits by occupation
           </a>
           {' · '}
+          <a href="/chegada" className="text-gray-400 hover:text-gray-300 underline text-xs">
+            Chegada na Espanha
+          </a>
+          {' · '}
           <a href="/privacy" className="text-gray-400 hover:text-gray-300 underline text-xs">
             Privacy Policy
           </a>

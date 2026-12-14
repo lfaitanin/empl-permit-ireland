@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { BarChart3, Building2, Factory, MapPin, Globe, ShieldCheck, BookOpen, Info, Menu, X, ClipboardList, ChevronDown } from 'lucide-react';
+import { BarChart3, Building2, Factory, MapPin, Globe, ShieldCheck, BookOpen, Info, Menu, X, ClipboardList, ChevronDown, Plane } from 'lucide-react';
 import { useState, useRef, useEffect } from 'react';
 import { useLang } from '../../i18n/LangContext';
 import type { Lang } from '../../types';
@@ -43,6 +43,7 @@ export default function Header() {
     { to: '/eligibility', label: t.nav.eligibility, icon: ShieldCheck },
     { to: '/visa-guide', label: t.nav.visaGuide, icon: BookOpen },
     { to: '/apply', label: t.nav.howToApply, icon: ClipboardList },
+    { to: '/chegada', label: lang === 'pt' ? 'Chegada' : lang === 'es' ? 'Llegada' : 'Spain', icon: Plane },
     { to: '/about', label: t.nav.about, icon: Info },
   ];
 
