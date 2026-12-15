@@ -122,7 +122,7 @@ const TRACK_META: readonly { id: TrackId; title: string; blurb: string }[] = [
   {
     id: 'work-permit',
     title: 'Visto de trabalho',
-    blurb: 'Os passos da Irlanda abrem páginas públicas deste site. Não há conta partilhada nem API. O passo de Espanha fica em confirmar até haver página oficial.',
+    blurb: 'Os passos da Irlanda abrem o explorador público em ie-work-permits.com. Este portal não tem conta nesse site e não chama API. O passo de Espanha fica em confirmar até haver página oficial.',
   },
   {
     id: 'nie-tie',
@@ -149,51 +149,51 @@ const TRACK_META: readonly { id: TrackId; title: string; blurb: string }[] = [
 const IRELAND_HANDOFFS: readonly { slug: string; href: string; title: string; body: string }[] = [
   {
     slug: 'eligibility',
-    href: '/eligibility',
+    href: 'https://www.ie-work-permits.com/eligibility',
     title: 'Elegibilidade por ocupação',
-    body: 'Abra a página pública e procure a ocupação que você mesmo escrever. Salários, quotas e prazos ficam nessa página e não são copiados para esta checklist.',
+    body: 'Abra a página pública do explorador da Irlanda e procure a ocupação que você mesmo escrever. Salários, quotas e prazos ficam nessa página e não são copiados para este portal.',
   },
   {
     slug: 'visa-guide',
-    href: '/visa-guide',
+    href: 'https://www.ie-work-permits.com/visa-guide',
     title: 'Stamps e permissões',
-    body: 'Abra a página pública de stamps e permissões. As regras ficam nessa página e não são copiadas para esta checklist.',
+    body: 'Abra a página pública de stamps e permissões no explorador da Irlanda. As regras ficam nessa página e não são copiadas para este portal.',
   },
   {
     slug: 'apply',
-    href: '/apply',
+    href: 'https://www.ie-work-permits.com/apply',
     title: 'Como pedir no portal EPOS',
-    body: 'Abra a página pública de como pedir. A conta e o pagamento são no portal que essa página indica. Esta checklist não entra no portal, não envia o pedido e não guarda credenciais. Nenhum valor de taxa é copiado para aqui.',
+    body: 'Abra a página pública de como pedir no explorador da Irlanda. A conta e o pagamento são no portal que essa página indica. Este portal não entra lá, não envia o pedido e não guarda credenciais. Nenhum valor de taxa é copiado para aqui.',
   },
   {
     slug: 'occupations',
-    href: '/occupations',
+    href: 'https://www.ie-work-permits.com/occupations',
     title: 'Ocupações',
-    body: 'Abra esta página pública do explorador. Os números ficam nela e não são copiados para esta checklist.',
+    body: 'Abra esta página pública do explorador da Irlanda. Os números ficam nela e não são copiados para este portal.',
   },
   {
     slug: 'companies',
-    href: '/companies',
+    href: 'https://www.ie-work-permits.com/companies',
     title: 'Empresas que receberam permits',
-    body: 'Abra esta página pública do explorador. Os números ficam nela e não são copiados para esta checklist.',
+    body: 'Abra esta página pública do explorador da Irlanda. Os números ficam nela e não são copiados para este portal.',
   },
   {
     slug: 'sectors',
-    href: '/sectors',
+    href: 'https://www.ie-work-permits.com/sectors',
     title: 'Setores',
-    body: 'Abra esta página pública do explorador. Os números ficam nela e não são copiados para esta checklist.',
+    body: 'Abra esta página pública do explorador da Irlanda. Os números ficam nela e não são copiados para este portal.',
   },
   {
     slug: 'counties',
-    href: '/counties',
+    href: 'https://www.ie-work-permits.com/counties',
     title: 'Condados',
-    body: 'Abra esta página pública do explorador. Os números ficam nela e não são copiados para esta checklist.',
+    body: 'Abra esta página pública do explorador da Irlanda. Os números ficam nela e não são copiados para este portal.',
   },
   {
     slug: 'nationalities',
-    href: '/nationalities',
+    href: 'https://www.ie-work-permits.com/nationalities',
     title: 'Nacionalidades',
-    body: 'Abra esta página pública do explorador. Os números ficam nela e não são copiados para esta checklist.',
+    body: 'Abra esta página pública do explorador da Irlanda. Os números ficam nela e não são copiados para este portal.',
   },
 ];
 

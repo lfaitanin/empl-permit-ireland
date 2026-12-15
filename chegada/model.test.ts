@@ -15,10 +15,10 @@ import {
   toAnswers,
   type Answers,
   type StepStatus,
-} from '../src/chegada/model.ts';
-import { parseProfile } from '../src/chegada/storage.ts';
+} from './src/model.ts';
+import { parseProfile } from './src/storage.ts';
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const root = dirname(fileURLToPath(import.meta.url));
 
 function answers(overrides: Partial<Answers> = {}): Answers {
   return {
@@ -32,14 +32,14 @@ function answers(overrides: Partial<Answers> = {}): Answers {
 }
 
 const IRELAND_PATHS = [
-  '/eligibility',
-  '/visa-guide',
-  '/apply',
-  '/occupations',
-  '/companies',
-  '/sectors',
-  '/counties',
-  '/nationalities',
+  'https://www.ie-work-permits.com/eligibility',
+  'https://www.ie-work-permits.com/visa-guide',
+  'https://www.ie-work-permits.com/apply',
+  'https://www.ie-work-permits.com/occupations',
+  'https://www.ie-work-permits.com/companies',
+  'https://www.ie-work-permits.com/sectors',
+  'https://www.ie-work-permits.com/counties',
+  'https://www.ie-work-permits.com/nationalities',
 ];
 
 test('any nationality produces five tracks and three layers', () => {
@@ -117,7 +117,7 @@ test('next step skips Ireland links when the scope is Spain only', () => {
   const spain = answers({ workPermitScope: 'spain' });
   const checklist = buildChecklist(spain);
   assert.equal(nextStep(checklist, spain, {})?.id, 'work-permit:national:spain');
-  assert.ok(allSteps(checklist).some(step => step.href === '/eligibility'));
+  assert.ok(allSteps(checklist).some(step => step.href === 'https://www.ie-work-permits.com/eligibility'));
 
   const both = answers({ workPermitScope: 'both' });
   const bothList = buildChecklist(both);
@@ -191,9 +191,12 @@ test('stored profile keeps national state and drops paid layers', () => {
 
 test('the module does not invent a euro price, an API, or a checkout', () => {
   const sources = [
-    'src/chegada/model.ts',
-    'src/chegada/storage.ts',
-    'src/pages/Chegada.tsx',
+    'src/model.ts',
+    'src/storage.ts',
+    'src/Shell.tsx',
+    'src/pages/Home.tsx',
+    'src/pages/About.tsx',
+    'src/pages/Checklist.tsx',
   ].map(path => readFileSync(join(root, path), 'utf8')).join('\n');
 
   assert.match(sources, /preço em euros fica por fixar/);

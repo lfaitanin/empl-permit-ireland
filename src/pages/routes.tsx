@@ -24,7 +24,6 @@ export const pageRoutes = [
   { path: '/eligibility', Page: lazyPage(() => import('./Eligibility')) },
   { path: '/visa-guide', Page: lazyPage(() => import('./VisaGuide')) },
   { path: '/apply', Page: lazyPage(() => import('./HowToApply')) },
-  { path: '/chegada', Page: lazyPage(() => import('./Chegada')) },
   { path: '/occupations', Page: lazyPage(() => import('./Occupations')) },
   { path: '/occupations/:slug', Page: lazyPage(() => import('./OccupationDetail')) },
   { path: '/about', Page: lazyPage(() => import('./About')) },
